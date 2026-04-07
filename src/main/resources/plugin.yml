@@ -1,0 +1,16 @@
+name: AlertPlugin
+version: 1.0
+main: me.alertplugin.AlertPlugin
+api-version: 1.20
+
+commands:
+  alert:
+    description: Stuur een alert bericht
+    aliases: [alert]
+    usage: /<command> <lookup|chat|rollback|restore>
+
+
+permissions:
+alert.use:
+description: Gebruik van het alert commando
+default: op
